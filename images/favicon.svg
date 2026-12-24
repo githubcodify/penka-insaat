@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <style>
+    .navy { fill: #17212B; }
+    .orange { fill: #F79005; }
+    @media (prefers-color-scheme: dark) {
+      .navy { fill: #FFFFFF; }
+    }
+  </style>
+  <path class="navy" d="M 67.58 18.00 H 307.32 A 180.99 175.72 0 0 1 429.46 323.39 L 364.42 266.13 A 93.93 91.20 0 0 0 307.32 102.52 H 153.85 V 154.00 L 67.58 229.96 Z"/>
+  <path class="orange" d="M 195.46 155.91 L 367.24 307.16 L 367.24 360.54 L 195.46 209.29 L 23.69 360.54 L 23.69 307.16 Z"/>
+  <path class="navy" fill-rule="evenodd" d="M 195.46 238.95 L 323.35 351.55 L 323.35 494.00 L 67.58 494.00 L 67.58 351.55 Z M 156.51 343.83 H 189.85 V 377.17 H 156.51 Z M 201.08 343.83 H 234.42 V 377.17 H 201.08 Z M 156.51 388.40 H 189.85 V 421.74 H 156.51 Z M 201.08 388.40 H 234.42 V 421.74 H 201.08 Z"/>
+</svg>
