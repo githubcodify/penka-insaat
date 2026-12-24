@@ -1,14 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 2048 715" width="2048" height="715">
-  <defs>
-    <mask id="p-roof-clearance">
-      <rect x="-24" y="-24" width="2048" height="715" fill="#FFFFFF"/>
-      <path d="M 171.68 102.71 L 671.68 542.99 V 700 H -328.32 V 542.99 Z" fill="#000000"/>
-    </mask>
-  </defs>
   <rect x="-24" y="-24" width="2048" height="715" fill="#FFFFFF"/>
-  <!-- P Emblem + Geometric House Icon -->
-  <path d="M 45.89 4.99 H 281.70 A 178.03 172.84 0 1 1 281.70 350.68 H 130.74 V 450.68 H 45.89 Z M 130.74 88.13 H 281.70 A 92.39 89.70 0 1 1 281.70 267.54 H 130.74 Z" fill="#17212B" fill-rule="evenodd" mask="url(#p-roof-clearance)"/>
+  <!-- P Emblem + Geometric House Icon (Mask-free pure vector paths) -->
+  <path d="M 45.89 4.99 H 281.70 A 178.03 172.84 0 0 1 401.84 305.38 L 337.87 249.05 A 92.39 89.70 0 0 0 281.70 88.13 H 130.74 V 138.76 L 45.89 213.48 Z" fill="#17212B"/>
   <path d="M 171.68 140.64 L 340.64 289.41 L 340.64 341.92 L 171.68 193.15 L 2.72 341.92 L 2.72 289.41 Z" fill="#F79005"/>
   <path d="M 171.68 222.32 L 297.47 333.08 L 297.47 473.20 L 45.89 473.20 L 45.89 333.08 Z M 133.36 325.49 H 166.15 V 358.28 H 133.36 Z M 177.20 325.49 H 209.99 V 358.28 H 177.20 Z M 133.36 369.33 H 166.15 V 402.12 H 133.36 Z M 177.20 369.33 H 209.99 V 402.12 H 177.20 Z" fill="#17212B" fill-rule="evenodd"/>
   <!-- PENKA İNŞAAT & Tagline (Vectorized from Original High-Res) -->
